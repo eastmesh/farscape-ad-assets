@@ -1,9 +1,18 @@
 # Farscape ad assets
 
-All of the files are attached to the **[latest release](../../releases/latest)**. Open it and download what you need from the "Assets" list.
+4K (3840×2160, 24 fps) assets for the 45-second Farscape ad. To download a file, open it here on GitHub and click **Download raw file**. To get everything at once, use **Code → Download ZIP**, or clone the repo with Git LFS installed.
 
-| Asset | What it is |
+| File or folder | What it is |
 |---|---|
+| `farscape-ad-45s-4k.mp4` | The finished ad, with voiceover and music |
+| `farscape-ad-45s-4k-transparent.mov` | The same ad with no background (ProRes 4444 with alpha, audio included) |
+| `clips/` | Each UI piece on its own, transparent (ProRes 4444 with alpha) |
+| `webm/` | Small transparent WebM copies of everything, for the web |
+| `stills/` | Caption bubbles, themed captions and logos as transparent PNGs |
+| `audio/` | Final mix, voiceover only, music only |
+| `storyboard-4k.jpg`, `preview-transparent-on-checkerboard-1080p.mp4` | Quick previews |
+
+---|---|
 | `farscape-ad-45s-4k.mp4` | The finished ad, 3840×2160, 24 fps, with voiceover and music |
 | `farscape-ad-45s-4k-transparent.mov` | The same ad with no background (ProRes 4444 with alpha, audio included) |
 | `01-…` to `11-….mov` | Each UI piece on its own, transparent (ProRes 4444 with alpha) |
@@ -58,8 +67,8 @@ Notes:
 - `logo-wordmark.png`, `logo-icon.png`.
 
 ## Audio
-- `audio-voiceover-and-music.wav`: the final mix, 45.0s.
-- `audio-voiceover-only.wav` and `audio-music-only.wav`, if you want to rebalance.
+- `audio/audio-voiceover-and-music.wav`: the final mix, 45.0s.
+- `audio/audio-voiceover-only.wav` and `audio/audio-music-only.wav`, if you want to rebalance.
 
 Voiceover cue times (seconds):
 
